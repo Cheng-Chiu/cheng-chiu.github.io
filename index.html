@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cheng Chiu (邱丞) | Computer Architecture and Dependable Computing</title>
+  <meta name="description" content="Cheng Chiu (邱丞) studies reliable and efficient computing systems, with interests in orbital computing and fault tolerance in large-scale AI systems.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script>
+    try {
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#about">Skip to content</a>
+  <div class="layout">
+    <header class="profile">
+      <div class="portrait-frame">
+        <img class="portrait" src="assets/ChengChiu_photo.jpg" width="1536" height="2048" alt="Cheng Chiu holding a Michigan championship sign">
+      </div>
+      <div class="identity">
+        <h1>Cheng Chiu <span lang="zh-Hant">(邱丞)</span></h1>
+        <p>University of Michigan</p>
+      </div>
+      <ul class="contact">
+        <li>
+          <a href="mailto:ccchiu@umich.edu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+            Email
+          </a>
+        </li>
+        <li>
+          <a href="https://scholar.google.com/citations?user=y_a7XXEAAAAJ&amp;hl=en&amp;oi=sra" title="Cheng Chiu’s Google Scholar profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1 9 11-5 11 5-11 5L1 9Zm5 2.3V17q6 5 12 0v-5.7M22 10v6"/></svg>
+            Google Scholar
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Cheng-Chiu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 1a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.32-3.79-1.32-.51-1.29-1.25-1.64-1.25-1.64-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.64 1.22 3.28.93.1-.72.39-1.22.71-1.5-2.5-.28-5.12-1.24-5.12-5.55 0-1.23.44-2.23 1.16-3.02-.11-.28-.5-1.43.11-2.98 0 0 .95-.31 3.1 1.15a10.8 10.8 0 0 1 5.64 0c2.14-1.46 3.09-1.15 3.09-1.15.62 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.26-5.13 5.54.4.35.76 1.04.76 2.1v3.06c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 1Z"/></svg>
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/chengchiu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="2"/><circle cx="7" cy="7" r="1.3" fill="currentColor" stroke="none"/><path stroke-width="2.4" d="M7 11v6.5M11.5 11v6.5m0-4a3 3 0 0 1 6 0v4"/></svg>
+            LinkedIn
+          </a>
+        </li>
+        <li>
+          <!-- CV layout adapted from Claud D. Park's Awesome-CV (https://github.com/posquit0/Awesome-CV)
+               and Hyungtae Lim's Awesome-PhD-CV (https://github.com/LimHyungTae/Awesome-PhD-CV).
+               Layout license https://creativecommons.org/licenses/by-sa/4.0/ -->
+          <a href="assets/cheng-chiu-cv.pdf" aria-label="Curriculum vitae (PDF)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm8 0v6h5m-11 5h7m-7 4h5"/></svg>
+            CV
+          </a>
+        </li>
+      </ul>
+    </header>
+
+    <nav aria-label="Sections">
+      <div class="sections">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#interests">Interests</a>
+      </div>
+      <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.1A9 9 0 0 1 9.9 3.2a9 9 0 1 0 10.9 10.9Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+    </nav>
+
+    <main>
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About Me</h2>
+        <p>I am interested in computer architecture, with a particular focus on reliable and efficient computing systems. I earned my bachelor’s degree from the <a href="https://umich.edu/">University of Michigan</a> in 2026, with a double major in computer science and physics and a minor in electrical engineering.</p>
+        <p>In Prof. Nathaniel Bleier’s <a href="https://crucible.eecs.umich.edu/">Crucible Computing Group</a>, I worked on <strong>reliable computing in low Earth orbit</strong>. I studied how the circuit topology and timing of arithmetic units affect which errors arithmetic codes can detect. I also modeled how spacecraft shielding changes the energy of particles reaching a chip, allowing us to estimate soft error rates for different orbits and circuit layouts.</p>
+        <p>More recently, I’ve become interested in <strong>fault tolerance in large-scale AI systems</strong>. How can <a href="https://arxiv.org/abs/2310.09568">wafer-scale processors</a> tolerate inevitable manufacturing defects while minimizing the cost in chip area and performance? In <a href="https://arxiv.org/abs/2410.21680">distributed training clusters</a>, how can we detect hardware failures quickly, and how should hardware and software coordinate to keep utilization high on healthy nodes when others go offline?</p>
+      </section>
+
+      <section id="publications" aria-labelledby="pub-title">
+        <h2 id="pub-title">Publications</h2>
+        <article class="paper">
+          <a class="figure chart" href="assets/date-figure-1.png" aria-label="View Figure 1 at full size, an overview of circuit-aware error detection">
+            <img src="assets/date-figure-1.png" width="1592" height="872" alt="Figure 1 illustrates how fault injection and circuit aging simulations evaluate arithmetic error detection codes.">
+          </a>
+          <div class="citation">
+            <h3>Circuit-Aware Analysis of Arithmetic Error Detection Codes</h3>
+            <p><strong>Cheng Chiu</strong>, Keyon Mazandarani, Nathan Bleier</p>
+            <p class="venue">DATE 2026</p>
+            <div class="resources">
+              <a href="https://doi.org/10.23919/DATE69613.2026.11539633">Paper</a>
+              <a href="https://github.com/Cheng-Chiu/Circuit-Aware-EDC">Code</a>
+              <details name="date-2026">
+                <summary>Summary</summary>
+                <p>The same error detection code can offer different levels of protection in different adders. We used gate-level fault injection and formal verification to identify which undetectable errors a given circuit can actually produce.</p>
+              </details>
+              <details name="date-2026">
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{chiu2026circuit,
+  title = {Circuit-Aware Analysis of Arithmetic Error Detection Codes},
+  author = {Chiu, Cheng and Mazandarani, Keyon and Bleier, Nathan},
+  booktitle = {Design, Automation and Test in Europe Conference (DATE)},
+  pages = {1--3},
+  year = {2026},
+  doi = {10.23919/DATE69613.2026.11539633}
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+        <article class="paper">
+          <figure class="figure">
+            <img src="assets/orbit.webp" width="1774" height="887" alt="Satellite in low Earth orbit">
+            <figcaption>Generated with OpenAI ImageGen</figcaption>
+          </figure>
+          <div class="citation">
+            <h3>Layout-Based Soft Error Analysis for Datapaths in Low Earth Orbit</h3>
+            <p>Barry Lyu, Jacob Mack, <strong>Cheng Chiu</strong>, Dennis Sylvester, Nathaniel Bleier</p>
+            <p class="venue">ICCAD 2026</p>
+            <div class="resources">
+              <a href="https://crucible.eecs.umich.edu/papers/layout-based-soft-error-analysis-for-datapaths-in-low-earth-orbit-35">Publication page</a>
+              <details name="iccad-2026">
+                <summary>Summary</summary>
+                <p>We linked radiation models for four orbits to the physical layouts of eight circuits. This let us estimate how often a particle strike reaches the output as an error and how often the circuit masks it.</p>
+              </details>
+              <details name="iccad-2026">
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{lyu2026layout,
+  title = {Layout-Based Soft Error Analysis for Datapaths in Low {Earth} Orbit},
+  author = {Lyu, Barry and Mack, Jacob and Chiu, Cheng and Sylvester, Dennis and Bleier, Nathaniel},
+  booktitle = {IEEE/ACM International Conference on Computer-Aided Design (ICCAD)},
+  year = {2026},
+  url = {https://crucible.eecs.umich.edu/papers/layout-based-soft-error-analysis-for-datapaths-in-low-earth-orbit-35}
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+        <details class="physics">
+          <summary>Physics publications <span>(3)</span></summary>
+          <article>
+            <h3>A Resummed Hydrodynamic Description of Relativistic Heavy-Ion Collisions</h3>
+            <p><strong>Cheng Chiu</strong>, Gabriel Denicol, Matthew Luzum, Chun Shen</p>
+            <p class="venue">Journal of Physics G, 53, 095105 (2026)</p>
+            <div class="resources">
+              <a href="https://doi.org/10.1088/1361-6471/aea878">Paper</a>
+              <a href="https://arxiv.org/abs/2508.05292">arXiv</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@article{chiu2026resummed,
+  title = {A Resummed Hydrodynamic Description of Relativistic Heavy-Ion Collisions},
+  author = {Chiu, Cheng and Denicol, Gabriel and Luzum, Matthew and Shen, Chun},
+  journal = {Journal of Physics G: Nuclear and Particle Physics},
+  volume = {53},
+  pages = {095105},
+  year = {2026},
+  doi = {10.1088/1361-6471/aea878}
+}</pre>
+              </details>
+            </div>
+          </article>
+          <article>
+            <h3>Cross Sections of η Mesons in p+p Collisions at Forward Rapidity at √s = 500 GeV and Central Rapidity at √s = 510 GeV</h3>
+            <p>PHENIX Collaboration, including <strong>Cheng Chiu</strong></p>
+            <p class="venue">Physical Review D, 113, 092011 (2026)</p>
+            <div class="resources">
+              <a href="https://doi.org/10.1103/zvkl-wrlc">Paper</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@article{phenix2026cross,
+  title = {Cross Sections of {$\eta$} Mesons in {$p+p$} Collisions at Forward Rapidity at {$\sqrt{s}=500$ GeV} and Central Rapidity at {$\sqrt{s}=510$ GeV}},
+  author = {{PHENIX Collaboration}},
+  journal = {Physical Review D},
+  volume = {113},
+  pages = {092011},
+  year = {2026},
+  doi = {10.1103/zvkl-wrlc}
+}</pre>
+              </details>
+            </div>
+          </article>
+          <article>
+            <h3>Exploring Theoretical Uncertainties in the Hydrodynamic Description of Relativistic Heavy-Ion Collisions</h3>
+            <p><strong>Cheng Chiu</strong>, Chun Shen</p>
+            <p class="venue">Physical Review C, 103, 064901 (2021)</p>
+            <div class="resources">
+              <a href="https://doi.org/10.1103/PhysRevC.103.064901">Paper</a>
+              <a href="https://arxiv.org/abs/2103.09848">arXiv</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@article{chiu2021exploring,
+  title = {Exploring Theoretical Uncertainties in the Hydrodynamic Description of Relativistic Heavy-Ion Collisions},
+  author = {Chiu, Cheng and Shen, Chun},
+  journal = {Physical Review C},
+  volume = {103},
+  pages = {064901},
+  year = {2021},
+  doi = {10.1103/PhysRevC.103.064901}
+}</pre>
+              </details>
+            </div>
+          </article>
+        </details>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title">
+        <h2 id="experience-title">Experience</h2>
+        <div class="entry">
+          <h3>Software R&amp;D Intern, FullVision</h3>
+          <span>Jul – Aug 2026</span>
+          <p class="affiliation">Cadence Design Systems</p>
+          <p>I evaluated hypergraph partitioning methods for reconstructing waveforms during hardware emulation.</p>
+        </div>
+        <div class="entry">
+          <h3>Undergraduate Researcher</h3>
+          <span>2025 – 2026</span>
+          <p class="affiliation"><a href="https://crucible.eecs.umich.edu/">Crucible Computing Group</a>, University of Michigan</p>
+          <p class="mentor">Mentored by <a href="https://crucible.eecs.umich.edu/people/nathan-bleier">Prof. Nathaniel Bleier</a></p>
+          <p>I built a SystemVerilog framework for injecting faults into arithmetic circuits and modeled how orbit and shielding affect the radiation that reaches a chip.</p>
+        </div>
+        <div class="entry">
+          <h3>Undergraduate Researcher</h3>
+          <span>May – Aug 2024</span>
+          <p class="affiliation"><a href="https://alpha.web.cern.ch/">ALPHA Collaboration</a>, CERN</p>
+          <p class="mentor">Mentored by <a href="https://www.swansea.ac.uk/staff/n.madsen/">Prof. Niels Madsen</a></p>
+          <p>I aligned a 486 nm laser for antihydrogen spectroscopy and modeled the separation of positrons and beryllium ions in a rotating plasma.</p>
+        </div>
+        <div class="entry">
+          <h3>Undergraduate Researcher</h3>
+          <span>2023 – 2025</span>
+          <p class="affiliation"><a href="https://www.phenix.bnl.gov/index.html">PHENIX Collaboration</a>, Brookhaven National Laboratory and University of Michigan</p>
+          <p class="mentor">Mentored by <a href="https://public.websites.umich.edu/~caidala/index.html">Prof. Christine Aidala</a></p>
+          <p>I measured η meson production in proton–proton collisions and used Monte Carlo simulations to estimate the detector’s reconstruction efficiency.</p>
+        </div>
+        <div class="entry">
+          <h3>Undergraduate Researcher</h3>
+          <span>2020 – 2025</span>
+          <p class="affiliation">Wayne State University</p>
+          <p class="mentor">Mentored by <a href="https://chunshen1987.github.io/">Prof. Chun Shen</a></p>
+          <p>I studied how causality constrains hydrodynamic models of relativistic heavy-ion collisions.</p>
+        </div>
+      </section>
+
+      <section id="teaching" aria-labelledby="teaching-title">
+        <h2 id="teaching-title">Teaching</h2>
+        <div class="entry">
+          <h3>Instructional Aide</h3>
+          <span>2025 – 2026</span>
+          <p class="affiliation">Introduction to Computer Organization, University of Michigan</p>
+        </div>
+        <div class="entry">
+          <h3>Tutor</h3>
+          <span>2024 – 2025</span>
+          <p class="affiliation">Office of Academic Multicultural Initiatives, University of Michigan</p>
+        </div>
+      </section>
+
+      <section id="interests" aria-labelledby="interests-title">
+        <h2 id="interests-title">Other Interests</h2>
+        <p>I love horses and collect plushies modeled after real horses. I also enjoy live music and have recently seen Ave Mujica, ASCA, and May’n in concert.</p>
+      </section>
+      <footer>
+        <span>© 2026 Cheng Chiu <span lang="zh-Hant">(邱丞)</span></span>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
